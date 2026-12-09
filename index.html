@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="sky-bg.css?v=20261207-r1">
     <link rel="stylesheet" href="onboarding-polish.css?v=20261207-r1">
     <link rel="stylesheet" href="galaxy-map.css?v=20261207-r1">
-    <link rel="stylesheet" href="parents-slide.css?v=20261207-3">
+    <link rel="stylesheet" href="parents-slide.css?v=20261209-1">
     <link rel="stylesheet" href="math-course.css?v=20261207-r1">
     <link rel="stylesheet" href="map-slide.css?v=20261207-r1">
     <link rel="stylesheet" href="team-slide.css?v=20261207-r1">
@@ -415,33 +415,36 @@
                  STEP 3b: ДЛЯ РОДИТЕЛЕЙ — бот «Farzandim» (можно пропустить)
                  ============================================================== -->
             <article class="slide-card" id="slide-8">
-                <div class="pa-head">
-                    <div class="pa-title">
+                <div class="pa-main">
+                    <div class="pa-col1">
                         <span class="step-badge" data-pa="badge">ДЛЯ РОДИТЕЛЕЙ</span>
-                        <h2 class="step-title" data-pa="title"></h2>
-                        <p class="step-desc" data-pa="sub"></p>
-                    </div>
-                    <div class="pa-tools">
-                        <div class="pa-seg" role="group" aria-label="Родитель"><button type="button" data-g="m" class="on" data-pa="mom">Мама</button><button type="button" data-g="d" data-pa="dad">Папа</button></div>
-                        <button type="button" class="skip-btn" onclick="parentsSkip()" data-i18n="btn_skip">Пропустить</button>
-                    </div>
-                    <img id="pa-person" class="pa-person" src="images/parents/mom.webp?v=1" width="528" height="560" alt="">
-                </div>
-                <div class="pa-body">
-                    <section class="pa-card see"><h3><span class="pa-hi blue"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#2f7bff" stroke-width="3.2" stroke-linecap="round"><path d="M6 20v-6M12 20V6M18 20v-10"/></svg></span><span data-pa="g1"></span></h3><div id="pa-see" class="pa-list"></div></section>
-                    <section class="pa-card push"><h3><span class="pa-hi gold"><img src="images/parents/bell.webp?v=1" width="26" height="30" alt=""></span><span data-pa="g2"></span></h3><div id="pa-push" class="pa-list"></div></section>
-                    <div class="pa-phone" aria-label="Farzandim">
-                        <div class="pa-notch"></div>
-                        <div class="pa-screen">
-                            <div class="pa-bar"><span class="pa-ava" aria-hidden="true">F</span><div><b>Farzandim</b><small data-pa="online"></small></div><img class="pa-bell" id="pa-bell" src="images/parents/bell.webp?v=1" width="26" height="30" alt=""></div>
-                            <div class="pa-note" id="pa-note"></div>
-                            <div class="pa-view" id="pa-view"></div>
+                        <h2 class="step-title pa-h" data-pa="title"></h2>
+                        <p class="pa-sb" data-pa="sub"></p>
+                        <div class="pa-rows" id="pa-rows" role="group">
+                            <button type="button" class="pa-rw" data-s="0"><span class="pa-dot d1" aria-hidden="true">✓</span><span class="pa-t" data-pa="r0"></span><span class="pa-ar" aria-hidden="true">›</span></button>
+                            <button type="button" class="pa-rw" data-s="1"><span class="pa-dot d2" aria-hidden="true">!</span><span class="pa-t" data-pa="r1"></span><span class="pa-ar" aria-hidden="true">›</span></button>
+                            <button type="button" class="pa-rw" data-s="2"><span class="pa-dot d3" aria-hidden="true">☰</span><span class="pa-t" data-pa="r2"></span><span class="pa-ar" aria-hidden="true">›</span></button>
+                            <button type="button" class="pa-rw" data-s="3"><span class="pa-dot d4" aria-hidden="true">★</span><span class="pa-t" data-pa="r3"></span><span class="pa-ar" aria-hidden="true">›</span></button>
                         </div>
+                        <button type="button" class="pa-go" id="pa-day"><span aria-hidden="true">▶</span><span data-pa="day"></span></button>
+                    </div>
+                    <div class="pa-col2">
+                        <div class="pa-th" id="pa-th" aria-live="polite"></div>
+                        <img id="pa-person" class="pa-person" src="images/parents/mom.webp?v=1" width="528" height="560" alt="">
+                        <div class="pa-sg" id="pa-sg" role="group"><button type="button" data-g="m" class="on" data-pa="mom">Мама</button><button type="button" data-g="d" data-pa="dad">Папа</button></div>
+                    </div>
+                    <div class="pa-col3">
+                        <div class="pa-lg" id="pa-lg" role="group"><button type="button" data-l="uz" class="on" data-pa="lorig">Оригинал (UZ)</button><button type="button" data-l="ru" data-pa="ltr">Перевод (RU)</button></div>
+                        <div class="pa-ph" aria-label="Farzandim"><div class="pa-sc">
+                            <div class="pa-hd"><span class="pa-fx"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#FFF1E6"/><path d="M8 14L10 6L17 11H23L30 6L32 14Q35 25 27 31Q20 35 13 31Q5 25 8 14Z" fill="#F2542D"/><circle cx="15" cy="21" r="2.4" fill="#fff"/><circle cx="25" cy="21" r="2.4" fill="#fff"/><path d="M17.5 27Q20 29 22.5 27" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span><div><b>Farzandim</b><small data-pa="online"></small></div></div>
+                            <div class="pa-ch" id="pa-ch" aria-live="polite"></div>
+                        </div></div>
                     </div>
                 </div>
                 <div class="slide-footer-row pa-foot">
                     <button type="button" class="btn-secondary" onclick="goToSlide(3)" data-i18n="btn_back">← Назад</button>
-                    <div class="pa-banner"><img src="images/parents/shield.webp?v=1" width="36" height="42" alt=""><span data-pa="banner"></span></div>
+                    <span class="pa-tx" data-pa="banner"></span>
+                    <button type="button" class="skip-btn" onclick="parentsSkip()" data-i18n="btn_skip">Пропустить</button>
                     <button type="button" class="primary-big-btn" onclick="parentsNext()">
                         <span data-pa="next"></span>
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
@@ -1878,7 +1881,7 @@
     <script src="island-game.js?v=20261207-r1"></script>
     <script src="maze-drag.js?v=20261207-r1"></script>
     <script src="course-choice.js?v=20261207-r1"></script>
-    <script src="parents-slide.js?v=20261207-3"></script>
+    <script src="parents-slide.js?v=20261209-1"></script>
     <script src="design-path.js?v=20261207-r1"></script>
     <script src="map-opportunities.js?v=20261207-r1"></script>
     <script src="team-slide.js?v=20261207-r1"></script>
